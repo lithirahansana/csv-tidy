@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csv-tidy"
+version = "0.1.0"
+description = "A small, dependency-free CSV cleanup utility"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[project.scripts]
+csv-tidy = "csv_tidy:main"
+
+[tool.setuptools]
+py-modules = ["csv_tidy"]
